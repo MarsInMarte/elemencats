@@ -1,0 +1,243 @@
+[gd_scene format=3 uid="uid://bx4486coeddx4"]
+
+[ext_resource type="Script" uid="uid://obplic6mfdob" path="res://scripts/parede_fragil.gd" id="1_bwj4b"]
+[ext_resource type="Texture2D" uid="uid://cih1iunq6c63h" path="res://sprites/Objetos Animados/paredesozinha.png" id="2_cq4wd"]
+[ext_resource type="Texture2D" uid="uid://bctce32mcnhpi" path="res://sprites/Objetos Animados/molhandoparede.png" id="3_kewsa"]
+[ext_resource type="Texture2D" uid="uid://b2a4yk068wuqk" path="res://sprites/Objetos Animados/molhandoparede - Copia.png" id="4_cv63e"]
+[ext_resource type="Texture2D" uid="uid://m1hd1nmsmahm" path="res://sprites/pedraquebrando - Copia.png" id="5_kewsa"]
+[ext_resource type="Texture2D" uid="uid://dhod04mro7edn" path="res://sprites/pedraquebrando.png" id="6_cv63e"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_x2xxo"]
+size = Vector2(14, 119)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1s4pk"]
+atlas = ExtResource("3_kewsa")
+region = Rect2(0, 0, 67, 140)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_x2xxo"]
+atlas = ExtResource("3_kewsa")
+region = Rect2(67, 0, 67, 140)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2cbcq"]
+atlas = ExtResource("3_kewsa")
+region = Rect2(134, 0, 67, 140)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_isj1j"]
+atlas = ExtResource("3_kewsa")
+region = Rect2(201, 0, 67, 140)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_so66j"]
+atlas = ExtResource("3_kewsa")
+region = Rect2(268, 0, 67, 140)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_tr1x6"]
+atlas = ExtResource("3_kewsa")
+region = Rect2(335, 0, 67, 140)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_d5akn"]
+atlas = ExtResource("3_kewsa")
+region = Rect2(402, 0, 67, 140)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wbtxt"]
+atlas = ExtResource("3_kewsa")
+region = Rect2(469, 0, 67, 140)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_x2fux"]
+atlas = ExtResource("3_kewsa")
+region = Rect2(536, 0, 67, 140)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_s7g0b"]
+atlas = ExtResource("4_cv63e")
+region = Rect2(0, 0, 67, 140)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mmfjm"]
+atlas = ExtResource("4_cv63e")
+region = Rect2(67, 0, 67, 140)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_k8ld0"]
+atlas = ExtResource("4_cv63e")
+region = Rect2(134, 0, 67, 140)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mbb35"]
+atlas = ExtResource("4_cv63e")
+region = Rect2(201, 0, 67, 140)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_iw4em"]
+atlas = ExtResource("4_cv63e")
+region = Rect2(268, 0, 67, 140)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_cw4b2"]
+atlas = ExtResource("5_kewsa")
+region = Rect2(0, 0, 110, 140)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_oswlf"]
+atlas = ExtResource("6_cv63e")
+region = Rect2(0, 0, 68, 140)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_j8y7i"]
+atlas = ExtResource("6_cv63e")
+region = Rect2(68, 0, 68, 140)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qhsoe"]
+atlas = ExtResource("6_cv63e")
+region = Rect2(136, 0, 68, 140)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_glkpy"]
+atlas = ExtResource("6_cv63e")
+region = Rect2(204, 0, 68, 140)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ssck7"]
+atlas = ExtResource("6_cv63e")
+region = Rect2(272, 0, 68, 140)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_odhm2"]
+atlas = ExtResource("6_cv63e")
+region = Rect2(340, 0, 68, 140)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_83kut"]
+atlas = ExtResource("6_cv63e")
+region = Rect2(408, 0, 68, 140)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_nasm6"]
+atlas = ExtResource("5_kewsa")
+region = Rect2(110, 0, 110, 140)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ra0uv"]
+atlas = ExtResource("5_kewsa")
+region = Rect2(0, 0, 110, 140)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_3xd07"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_cq4wd")
+}],
+"loop": 1,
+"name": &"parede",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1s4pk")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_x2xxo")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_2cbcq")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_isj1j")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_so66j")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_tr1x6")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_d5akn")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wbtxt")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_x2fux")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_s7g0b")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mmfjm")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_k8ld0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mbb35")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_iw4em")
+}],
+"loop": 0,
+"name": &"parede molhando",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_cw4b2")
+}],
+"loop": 0,
+"name": &"parede quebrada",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_oswlf")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_j8y7i")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qhsoe")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_glkpy")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ssck7")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_odhm2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_83kut")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_nasm6")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ra0uv")
+}],
+"loop": 0,
+"name": &"parede quebrando",
+"speed": 10.0
+}, {
+"frames": [],
+"loop": 1,
+"name": &"parede reforcada",
+"speed": 5.0
+}, {
+"frames": [],
+"loop": 0,
+"name": &"parede reforcada quebrada",
+"speed": 5.0
+}, {
+"frames": [],
+"loop": 0,
+"name": &"parede reforcada quebrando",
+"speed": 10.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_2cbcq"]
+size = Vector2(18, 130)
+
+[node name="ParedeComFresta" type="StaticBody2D" unique_id=668898416]
+script = ExtResource("1_bwj4b")
+metadata/_edit_group_ = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=293288108]
+position = Vector2(-2, -31.5)
+shape = SubResource("RectangleShape2D_x2xxo")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=2066408064]
+position = Vector2(1, -17)
+sprite_frames = SubResource("SpriteFrames_3xd07")
+animation = &"parede quebrada"
+autoplay = "parede"
+
+[node name="Area2D" type="Area2D" parent="." unique_id=441515083]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=1958468884]
+position = Vector2(-2, -29)
+shape = SubResource("RectangleShape2D_2cbcq")

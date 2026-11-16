@@ -1,0 +1,41 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/bola_ar.gd" id="1_bola"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_bola"]
+radius = 7.0
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_bola"]
+animations = [{
+"frames": [],
+"loop": true,
+"name": &"voando",
+"speed": 12.0
+}, {
+"frames": [],
+"loop": false,
+"name": &"explosao",
+"speed": 15.0
+}]
+
+[node name="BolaAr" type="Area2D"]
+script = ExtResource("1_bola")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("CircleShape2D_bola")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+sprite_frames = SubResource("SpriteFrames_bola")
+animation = &"voando"
+
+[node name="Faiscas" type="CPUParticles2D" parent="."]
+amount = 18
+lifetime = 0.3
+local_coords = false
+spread = 180.0
+gravity = Vector2(0, -20)
+initial_velocity_min = 15.0
+initial_velocity_max = 35.0
+scale_amount_min = 2.0
+scale_amount_max = 3.5
+color = Color(0.8, 0.98, 1, 0.75)

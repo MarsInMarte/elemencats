@@ -1,0 +1,119 @@
+[gd_scene format=3 uid="uid://cdbn7psx6asx7"]
+
+[ext_resource type="Script" uid="uid://rp8phh0pqaaa" path="res://scripts/obstaculo_queimavel.gd" id="1_obst"]
+[ext_resource type="Texture2D" uid="uid://bbkkuhge60mi3" path="res://sprites/Objetos Animados/Tree 1.png" id="2_gmklj"]
+[ext_resource type="Texture2D" uid="uid://bukd4s51lp13u" path="res://sprites/Objetos Animados/arvorefogo.png" id="3_nhts6"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_obst"]
+resource_local_to_scene = true
+size = Vector2(38, 146)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_nhts6"]
+atlas = ExtResource("2_gmklj")
+region = Rect2(0, 0, 105, 148)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_n84ex"]
+atlas = ExtResource("3_nhts6")
+region = Rect2(0, 0, 108, 148)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kaaty"]
+atlas = ExtResource("3_nhts6")
+region = Rect2(108, 0, 108, 148)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hyur6"]
+atlas = ExtResource("3_nhts6")
+region = Rect2(216, 0, 108, 148)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2vflc"]
+atlas = ExtResource("3_nhts6")
+region = Rect2(324, 0, 108, 148)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xkadb"]
+atlas = ExtResource("3_nhts6")
+region = Rect2(432, 0, 108, 148)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7ird6"]
+atlas = ExtResource("3_nhts6")
+region = Rect2(540, 0, 108, 148)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_uuqhd"]
+atlas = ExtResource("3_nhts6")
+region = Rect2(648, 0, 108, 148)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_sdxlh"]
+atlas = ExtResource("3_nhts6")
+region = Rect2(756, 0, 108, 148)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_htot8"]
+atlas = ExtResource("3_nhts6")
+region = Rect2(864, 0, 108, 148)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_u3f77"]
+atlas = ExtResource("3_nhts6")
+region = Rect2(972, 0, 108, 148)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_issj2"]
+atlas = ExtResource("3_nhts6")
+region = Rect2(1080, 0, 108, 148)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_obst"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_nhts6")
+}],
+"loop": 0,
+"name": &"parado",
+"speed": 6.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_n84ex")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_kaaty")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hyur6")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_2vflc")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_xkadb")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7ird6")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_uuqhd")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_sdxlh")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_htot8")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_u3f77")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_issj2")
+}],
+"loop": 0,
+"name": &"queimando",
+"speed": 10.0
+}]
+
+[node name="ObstaculoQueimavel" type="StaticBody2D" unique_id=1063239053]
+scale = Vector2(2, 2)
+script = ExtResource("1_obst")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=719088552]
+position = Vector2(0, 1)
+shape = SubResource("RectangleShape2D_obst")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1552650996]
+sprite_frames = SubResource("SpriteFrames_obst")
+animation = &"queimando"
+autoplay = "parado"

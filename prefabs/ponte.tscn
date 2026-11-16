@@ -1,0 +1,90 @@
+[gd_scene format=3 uid="uid://cponte123456"]
+
+[ext_resource type="Script" uid="uid://bwm3ywwcg2p5o" path="res://scripts/porta.gd" id="1_ponte"]
+[ext_resource type="Texture2D" uid="uid://dnvtpsmr2l5v7" path="res://sprites/Objetos Animados/ponte.png" id="2_4f058"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ponte"]
+size = Vector2(88, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_67ns3"]
+atlas = ExtResource("2_4f058")
+region = Rect2(0, 0, 96, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_o0lwo"]
+atlas = ExtResource("2_4f058")
+region = Rect2(96, 0, 96, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_x8c4q"]
+atlas = ExtResource("2_4f058")
+region = Rect2(192, 0, 96, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_70kkb"]
+atlas = ExtResource("2_4f058")
+region = Rect2(288, 0, 96, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0ojia"]
+atlas = ExtResource("2_4f058")
+region = Rect2(384, 0, 96, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_upxdi"]
+atlas = ExtResource("2_4f058")
+region = Rect2(480, 0, 96, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4yt2y"]
+atlas = ExtResource("2_4f058")
+region = Rect2(576, 0, 96, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xds6i"]
+atlas = ExtResource("2_4f058")
+region = Rect2(672, 0, 96, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_o3tfl"]
+atlas = ExtResource("2_4f058")
+region = Rect2(768, 0, 96, 64)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_6dial"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_67ns3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_o0lwo")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_x8c4q")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_70kkb")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0ojia")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_upxdi")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_4yt2y")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_xds6i")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_o3tfl")
+}],
+"loop": 0,
+"name": &"aberta",
+"speed": 10.0
+}]
+
+[node name="Ponte" type="StaticBody2D" unique_id=143017833]
+script = ExtResource("1_ponte")
+tipo_objeto = "Ponte"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=738803105]
+position = Vector2(0, -2)
+shape = SubResource("RectangleShape2D_ponte")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=982045984]
+sprite_frames = SubResource("SpriteFrames_6dial")
+animation = &"aberta"

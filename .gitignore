@@ -1,0 +1,13 @@
+# Godot 4+ .gitignore
+.godot/
+*.translation
+
+# Mono / C# (se for usado no futuro)
+.mono/
+[Bb]in/
+[Oo]bj/
+
+# Arquivos temporários do SO
+.DS_Store
+Thumbs.db
+*.tmp

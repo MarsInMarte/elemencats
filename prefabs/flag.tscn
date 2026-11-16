@@ -1,0 +1,91 @@
+[gd_scene format=3 uid="uid://cflag1234567"]
+
+[ext_resource type="Script" uid="uid://bknataoa6hm8j" path="res://scripts/cama.gd" id="1_flag"]
+[ext_resource type="Texture2D" uid="uid://40dusbyih5wk" path="res://sprites/Camas/CatHomes.png" id="2_32e5v"]
+[ext_resource type="Texture2D" uid="uid://beoh3ir2wjwy1" path="res://sprites/CatHomes.png" id="3_f0dy8"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_flag"]
+size = Vector2(22, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_32e5v"]
+atlas = ExtResource("2_32e5v")
+region = Rect2(0, 0, 63, 63)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_q38m2"]
+atlas = ExtResource("2_32e5v")
+region = Rect2(0, 63, 63, 63)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pex38"]
+atlas = ExtResource("3_f0dy8")
+region = Rect2(63, 63, 63, 63)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vma8i"]
+atlas = ExtResource("3_f0dy8")
+region = Rect2(63, 0, 63, 63)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_e3sih"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_32e5v")
+}],
+"loop": 1,
+"name": &"agua",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_q38m2")
+}],
+"loop": 1,
+"name": &"ar",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_pex38")
+}],
+"loop": 1,
+"name": &"fogo",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_vma8i")
+}],
+"loop": 1,
+"name": &"terra",
+"speed": 5.0
+}, {
+"frames": [],
+"loop": 0,
+"name": &"agua_entrando",
+"speed": 10.0
+}, {
+"frames": [],
+"loop": 0,
+"name": &"ar_entrando",
+"speed": 10.0
+}, {
+"frames": [],
+"loop": 0,
+"name": &"fogo_entrando",
+"speed": 10.0
+}, {
+"frames": [],
+"loop": 0,
+"name": &"terra_entrando",
+"speed": 10.0
+}]
+
+[node name="Camas" type="Area2D" unique_id=1352689611]
+script = ExtResource("1_flag")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=292022617]
+position = Vector2(0, -8)
+shape = SubResource("RectangleShape2D_flag")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=895708640]
+position = Vector2(0, -8)
+sprite_frames = SubResource("SpriteFrames_e3sih")
+animation = &"terra"

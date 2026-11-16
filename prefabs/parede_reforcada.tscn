@@ -1,0 +1,55 @@
+[gd_scene format=3 uid="uid://cparereforc12"]
+
+[ext_resource type="Script" uid="uid://obplic6mfdob" path="res://scripts/parede_fragil.gd" id="1_ref"]
+[ext_resource type="Texture2D" uid="uid://d0qmokeyh0ubw" path="res://sprites/Objetos Animados/parede_porrada.png" id="2_porrada"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ref"]
+size = Vector2(18, 56)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ref1"]
+atlas = ExtResource("2_porrada")
+region = Rect2(0, 0, 67, 140)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_ref"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ref1")
+}],
+"loop": true,
+"name": &"parede reforcada",
+"speed": 5.0
+}, {
+"frames": [],
+"loop": false,
+"name": &"parede reforcada quebrando",
+"speed": 10.0
+}, {
+"frames": [],
+"loop": false,
+"name": &"parede reforcada quebrada",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ref_area"]
+size = Vector2(30, 68)
+
+[node name="ParedeReforcada" type="StaticBody2D"]
+script = ExtResource("1_ref")
+material_resistente = true
+precisa_molhar = false
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("RectangleShape2D_ref")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+position = Vector2(1, -17)
+sprite_frames = SubResource("SpriteFrames_ref")
+animation = &"parede reforcada"
+autoplay = "parede reforcada"
+
+[node name="Area2D" type="Area2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D"]
+position = Vector2(0, 6)
+shape = SubResource("RectangleShape2D_ref_area")

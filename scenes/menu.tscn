@@ -1,0 +1,47 @@
+[gd_scene format=3 uid="uid://cmenu1234567"]
+
+[ext_resource type="Script" uid="uid://cr3ktasvp681f" path="res://scripts/menu.gd" id="1_menu"]
+
+[node name="Menu" type="Control" unique_id=689711713]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_menu")
+
+[node name="Fundo" type="ColorRect" parent="." unique_id=966551788]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.14, 0.16, 0.22, 1)
+
+[node name="Titulo" type="Label" parent="." unique_id=171715143]
+layout_mode = 0
+offset_left = 40.0
+offset_top = 24.0
+offset_right = 280.0
+offset_bottom = 52.0
+text = "GATINHOS ELEMENTOS"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Botao2Players" type="Button" parent="." unique_id=2069476593]
+layout_mode = 0
+offset_left = 95.0
+offset_top = 74.0
+offset_right = 225.0
+offset_bottom = 104.0
+text = "2 PLAYERS"
+
+[node name="Botao4Players" type="Button" parent="." unique_id=1739981917]
+layout_mode = 0
+offset_left = 95.0
+offset_top = 116.0
+offset_right = 225.0
+offset_bottom = 146.0
+text = "4 PLAYERS"

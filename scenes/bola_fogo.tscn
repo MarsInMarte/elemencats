@@ -1,0 +1,42 @@
+[gd_scene format=3 uid="uid://d2f7h43ur8s38"]
+
+[ext_resource type="Script" uid="uid://vasfsktvaapb" path="res://scripts/bola_fogo.gd" id="1_bola"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_bola"]
+radius = 7.0
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_bola"]
+animations = [{
+"frames": [],
+"loop": false,
+"name": &"explosao",
+"speed": 15.0
+}, {
+"frames": [],
+"loop": true,
+"name": &"voando",
+"speed": 12.0
+}]
+
+[node name="BolaFogo" type="Area2D" unique_id=994007233]
+script = ExtResource("1_bola")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=514905366]
+visible = false
+shape = SubResource("CircleShape2D_bola")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1713955540]
+sprite_frames = SubResource("SpriteFrames_bola")
+animation = &"voando"
+
+[node name="Faiscas" type="CPUParticles2D" parent="." unique_id=411250097]
+visible = false
+amount = 18
+lifetime = 0.35
+spread = 180.0
+gravity = Vector2(0, -80)
+initial_velocity_min = 10.0
+initial_velocity_max = 30.0
+scale_amount_min = 2.0
+scale_amount_max = 4.0
+color = Color(1, 0.55, 0.1, 0.8)

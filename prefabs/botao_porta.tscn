@@ -1,0 +1,34 @@
+[gd_scene format=3 uid="uid://cbotao123456"]
+
+[ext_resource type="Script" uid="uid://g8t1riga1hay" path="res://scripts/botao_porta.gd" id="1_botao"]
+[ext_resource type="Texture2D" uid="uid://yit0e21iueai" path="res://sprites/botao.png" id="2_7yonm"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_botao"]
+size = Vector2(9, 5)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gp7cw"]
+atlas = ExtResource("2_7yonm")
+region = Rect2(12, 0, 32, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_4f058"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_gp7cw")
+}],
+"loop": 1,
+"name": &"solto",
+"speed": 5.0
+}]
+
+[node name="BotaoPorta" type="Area2D" unique_id=679476570]
+script = ExtResource("1_botao")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1447365149]
+position = Vector2(-0.5, -2.5)
+shape = SubResource("RectangleShape2D_botao")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=341355687]
+position = Vector2(-9, -15)
+sprite_frames = SubResource("SpriteFrames_4f058")
+animation = &"solto"

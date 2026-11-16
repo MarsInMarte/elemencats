@@ -1,0 +1,29 @@
+[gd_scene format=3 uid="uid://crastrogelo123"]
+
+[ext_resource type="Script" path="res://scripts/rastro_gelo.gd" id="1_gelo"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_gelo"]
+animations = [{
+"frames": [],
+"loop": false,
+"name": &"descongelando",
+"speed": 10.0
+}, {
+"frames": [],
+"loop": true,
+"name": &"gelo",
+"speed": 10.0
+}]
+
+[node name="RastroGelo" type="Node2D"]
+z_index = 10
+script = ExtResource("1_gelo")
+
+[node name="VisualProvisorio" type="Polygon2D" parent="."]
+color = Color(0.55, 0.9, 1, 0.85)
+polygon = PackedVector2Array(-10, -3, 10, -3, 10, 0, -10, 0)
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+position = Vector2(0, -2)
+sprite_frames = SubResource("SpriteFrames_gelo")
+animation = &"gelo"
