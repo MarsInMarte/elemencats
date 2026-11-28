@@ -1,0 +1,150 @@
+[gd_scene format=3 uid="uid://cfimdejogo8aa"]
+
+[ext_resource type="Script" uid="uid://cfimdejogo123" path="res://scripts/fim_de_jogo.gd" id="1_fim"]
+[ext_resource type="Texture2D" uid="uid://bbbcowuvie2a1" path="res://sprites/ending.jpeg" id="2_x10pv"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_painel_fim"]
+bg_color = Color(0.18, 0.11, 0.07, 0.88)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 3
+border_color = Color(0.9, 0.7, 0.32, 0.96)
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+corner_radius_bottom_left = 5
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_btn_normal"]
+bg_color = Color(0.24, 0.14, 0.08, 0.94)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 3
+border_color = Color(0.88, 0.68, 0.32, 0.95)
+corner_radius_top_left = 4
+corner_radius_top_right = 4
+corner_radius_bottom_right = 4
+corner_radius_bottom_left = 4
+shadow_color = Color(0.05, 0.02, 0.01, 0.55)
+shadow_size = 2
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_btn_pressed"]
+bg_color = Color(0.88, 0.62, 0.2, 0.98)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(1, 0.95, 0.75, 1)
+corner_radius_top_left = 4
+corner_radius_top_right = 4
+corner_radius_bottom_right = 4
+corner_radius_bottom_left = 4
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_btn_hover"]
+bg_color = Color(0.38, 0.22, 0.11, 0.98)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 3
+border_color = Color(1, 0.86, 0.42, 1)
+corner_radius_top_left = 4
+corner_radius_top_right = 4
+corner_radius_bottom_right = 4
+corner_radius_bottom_left = 4
+shadow_color = Color(0.05, 0.02, 0.01, 0.65)
+shadow_size = 3
+
+[node name="FimDeJogo" type="Control" unique_id=918273645]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_fim")
+
+[node name="FundoProvisorio" type="ColorRect" parent="." unique_id=918273646]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.11, 0.13, 0.22, 1)
+
+[node name="FundoArteFim" type="TextureRect" parent="." unique_id=918273647]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_x10pv")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="PainelMensagem" type="Panel" parent="." unique_id=918273648]
+layout_mode = 0
+offset_left = 44.0
+offset_top = 18.0
+offset_right = 276.0
+offset_bottom = 86.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_painel_fim")
+
+[node name="TituloFim" type="Label" parent="PainelMensagem" unique_id=918273649]
+layout_mode = 0
+offset_left = 10.0
+offset_top = 8.0
+offset_right = 222.0
+offset_bottom = 28.0
+theme_override_colors/font_color = Color(1, 0.88, 0.42, 1)
+theme_override_font_sizes/font_size = 11
+text = "FIM DE JOGO!"
+horizontal_alignment = 1
+
+[node name="SubtituloFim" type="Label" parent="PainelMensagem" unique_id=918273650]
+layout_mode = 0
+offset_left = 10.0
+offset_top = 30.0
+offset_right = 222.0
+offset_bottom = 62.0
+theme_override_colors/font_color = Color(0.98, 0.93, 0.82, 1)
+theme_override_font_sizes/font_size = 7
+text = "Todos os gatinhos elementais chegaram em casa
+e estão dormindo quentinhos em suas caminhas!"
+horizontal_alignment = 1
+
+[node name="BotaoJogarNovamente" type="Button" parent="." unique_id=918273651]
+layout_mode = 0
+offset_left = 21.0
+offset_top = 153.0
+offset_right = 149.0
+offset_bottom = 177.0
+theme_override_colors/font_color = Color(1, 0.95, 0.82, 1)
+theme_override_colors/font_focus_color = Color(1, 0.92, 0.55, 1)
+theme_override_colors/font_pressed_color = Color(0.16, 0.09, 0.04, 1)
+theme_override_colors/font_hover_color = Color(1, 0.93, 0.58, 1)
+theme_override_font_sizes/font_size = 8
+theme_override_styles/normal = SubResource("StyleBoxFlat_btn_normal")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_btn_pressed")
+theme_override_styles/hover = SubResource("StyleBoxFlat_btn_hover")
+theme_override_styles/focus = SubResource("StyleBoxFlat_btn_hover")
+text = "JOGAR NOVAMENTE"
+
+[node name="BotaoMenu" type="Button" parent="." unique_id=918273652]
+layout_mode = 0
+offset_left = 182.0
+offset_top = 153.0
+offset_right = 294.0
+offset_bottom = 177.0
+theme_override_colors/font_color = Color(0.96, 0.88, 0.68, 1)
+theme_override_colors/font_focus_color = Color(1, 0.92, 0.55, 1)
+theme_override_colors/font_pressed_color = Color(0.16, 0.09, 0.04, 1)
+theme_override_colors/font_hover_color = Color(1, 0.93, 0.58, 1)
+theme_override_font_sizes/font_size = 8
+theme_override_styles/normal = SubResource("StyleBoxFlat_btn_normal")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_btn_pressed")
+theme_override_styles/hover = SubResource("StyleBoxFlat_btn_hover")
+theme_override_styles/focus = SubResource("StyleBoxFlat_btn_hover")
+text = "MENU PRINCIPAL"

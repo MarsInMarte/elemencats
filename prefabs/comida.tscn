@@ -1,0 +1,77 @@
+[gd_scene format=3 uid="uid://ccomida123456"]
+
+[ext_resource type="Script" uid="uid://bknataoa6hm8j" path="res://scripts/cama.gd" id="1_comida"]
+[ext_resource type="Texture2D" uid="uid://cmruf1rfk5ws0" path="res://sprites/entradacaverna.png" id="2_a5b01"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_comida"]
+size = Vector2(55, 37)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_l50lj"]
+atlas = ExtResource("2_a5b01")
+region = Rect2(0, 0, 96, 64)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_comida"]
+animations = [{
+"frames": [],
+"loop": 1,
+"name": &"comida",
+"speed": 6.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_l50lj")
+}],
+"loop": 1,
+"name": &"entrada_caverna",
+"speed": 6.0
+}, {
+"frames": [],
+"loop": 0,
+"name": &"entrando_caverna",
+"speed": 10.0
+}, {
+"frames": [],
+"loop": 0,
+"name": &"pegando",
+"speed": 10.0
+}, {
+"frames": [],
+"loop": 1,
+"name": &"porta_aberta",
+"speed": 6.0
+}, {
+"frames": [],
+"loop": 0,
+"name": &"porta_abrindo",
+"speed": 10.0
+}, {
+"frames": [],
+"loop": 1,
+"name": &"porta_fechada",
+"speed": 6.0
+}, {
+"frames": [],
+"loop": 1,
+"name": &"saida_caverna",
+"speed": 6.0
+}, {
+"frames": [],
+"loop": 0,
+"name": &"saindo_caverna",
+"speed": 10.0
+}]
+
+[node name="Comida" type="Area2D" unique_id=1952689611]
+script = ExtResource("1_comida")
+tipo_objetivo = "EntradaCaverna"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1292022617]
+position = Vector2(-6.5, -10.5)
+shape = SubResource("RectangleShape2D_comida")
+
+[node name="VisualProvisorio" type="Node2D" parent="." unique_id=1292022618]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1895708640]
+position = Vector2(0, -16)
+sprite_frames = SubResource("SpriteFrames_comida")
+animation = &"entrada_caverna"
