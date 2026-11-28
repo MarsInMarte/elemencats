@@ -69,3 +69,4 @@ O jogo suporta **4 jogadores locais** simultâneos ou **2 jogadores com troca de
 ## Documentação Técnica Detalhada
 
 Para conferir toda a parte técnica do projeto, consulte o arquivo **[Baixar / Visualizar Documentação Técnica em PDF](Documenta%C3%A7%C3%A3o%20T%C3%A9cnica%20-%20ElemenCats.pdf)**.
+# ElemenCats
